@@ -1,12 +1,6 @@
 navbar_entries:
-  - title: website
-    url: https://www.cscc.edu/
-
   - title: LinkedIn
-    url: https://www.linkedin.com/
-
-  - title: GitHub
-    url: https://github.com/
+    url: https://www.linkedin.com/in/ryan-m-venter/
 
 project_entries:
   - title: AI and Emerging Technologies
