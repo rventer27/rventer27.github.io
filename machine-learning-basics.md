@@ -22,10 +22,15 @@ I chose to detail these two steps because I see the consequences of poor data ma
 
 ## Discussion Question 2: What application of machine learning did you discover while researching? How does ML improve or replace existing solutions? Is the application in development or actively being used by companies / institutions?
 
+As mentioned in my answer to question 1, the application of ML that I've researched is fish farms utilizing lasers to zap sea lice off of salmon. This is done to preserve the health of the fish as the lice can feed on and damage their skin. If lice population exceeds certain government-set limits, they can spread outside of the fish farms and negatively impact surrounding wild populations of fish. Controlling the lice leads to healthier fish, which in turn leads to thriving ecosystems and better supply for human use.
 
+The Stingray Marine Solutions delousing system is one example of this technology being applied in the real world. Based in Norway, this company leans heavily on ML in order for their system to accurately detect and attack lice. In their own words: "Through comprehensive labeling, specialized training, and rigorous testing, detectors are continuously refined and enhanced, ensuring greater accuracy, reliability, and efficiency in their performance over time."
+
+Through the use of ML, Stingray Marine Solutions and other companies are able to achieve much better results in drastically shorter amounts of time than if humans were solely responsible for this process. Since these machines can run autonomously for long periods of time, analyze fish in real-time at a much faster rate than humans, and provide targeted treatment for individual fish instead of having to run large groups through treatment programs, they outshine humans at this job in almost every way. The positive impact these systems have on the overall health of the salmon they treat is a vast improvement over what was likely once a time-intensive, manual process that entire teams of human researchers would oversee.
 
 ## Discussion Question 3: Describe AT LEAST ONE ethical concern using ML for this application?
 
+While this technology offers a robust way to keep salmon populations healthy, it is very dependent on accurate models and foolproof laser systems to work as intended. If the data feeding the system is faulty and results in a fish being targeted when it shouldn't be, the results can be detrimental to the animal. False positives can lead to fish being zapped and sustaining injuries as a result. If the system mistakes a fish's eye for a viable target, the fish could be left permanently blind. As is the case with most all applications of ML, ensuring that input data is accurate, execution is flawless, and results are interpretable is necessary.
 
 ## Research Sources:
 
