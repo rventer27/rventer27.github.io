@@ -1,6 +1,6 @@
 ---
 layout: post
-author: Student
+author: Ryan Venter
 tags: [cscc, artificial-intelligence, emerging-technologies]
 ---
 
