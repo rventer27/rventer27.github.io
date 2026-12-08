@@ -6,3 +6,6 @@ project_entries:
   - title: AI and Emerging Technologies
     url: ai-emerging-technologies
     desc: Discussion responses about AI and emerging technologies
+  - title: Machine Learning Basics
+    url: machine-learning-basics
+    desc: Brief analysis on an application of machine learning
