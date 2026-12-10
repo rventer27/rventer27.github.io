@@ -10,5 +10,5 @@ project_entries:
     url: machine-learning-basics
     desc: Brief analysis on an application of machine learning
   - title: Dune: an AI Analysis
-    url: Dune.md
+    url: dune
     desc: Using AI to analyze a story about a post-AI universe
