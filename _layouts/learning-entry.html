@@ -1,0 +1,16 @@
+---
+layout: portfolio-base
+---
+<main id="main" class="reading-page" tabindex="-1">
+  <article>
+    <header class="article-header">
+      <a class="back-link" href="{{ '/' | relative_url }}#work"><span aria-hidden="true">←</span> All work</a>
+      <h1 id="{{ page.title | slugify }}">{{ page.title | escape }}</h1>
+      {% if page.author %}<p class="byline">By {{ page.author | escape }}</p>{% endif %}
+    </header>
+    {% if page.draft_note %}
+      <p class="draft-note"><strong>Draft.</strong> {{ page.draft_note | escape }}</p>
+    {% endif %}
+    <div class="prose">{{ content }}</div>
+  </article>
+</main>

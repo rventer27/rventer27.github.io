@@ -1,10 +1,12 @@
 ---
-layout: post
+layout: learning-entry
+title: An AI Analysis of Dune
+draft_note: This page currently contains placeholder text from the emerging technologies assignment.
 author: Ryan Venter
 tags: [cscc, artificial-intelligence, emerging-technologies]
 ---
 
-# AI and Emerging Technologies
+## AI and Emerging Technologies
 
 ## Discussion Question 1: What emerging technology did you choose? How is AI being used to support this technology? 
 

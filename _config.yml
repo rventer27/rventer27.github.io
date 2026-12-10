@@ -1,5 +1,7 @@
 title: Ryan Venter - Student Learning Portfolio
 description: Welcome to my Student Learning Portfolio, where I will be housing some of my work this semester.
+portfolio_name: Ryan Venter
+url: https://rventer27.github.io
 
 remote_theme: ColumbusStateWorkforceInnovation/moonwalk-cscc
 
@@ -23,7 +25,7 @@ theme_config:
   home:
     title_projects: Portfolio
     title_misc_list: Details
-  
+
 plugins:
 - jekyll-remote-theme
 - jekyll-embed-video
