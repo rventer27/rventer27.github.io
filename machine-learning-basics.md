@@ -1,10 +1,9 @@
 ---
-layout: post
+layout: learning-entry
+title: Machine Learning Basics
 author: Ryan Venter
 tags: [cscc, artificial-intelligence, machine-learning]
 ---
-
-# Machine Learning Basics
 
 ## Discussion Question 1: Explain AT LEAST TWO of the seven steps of Machine Learning as you would explain to a friend that knows nothing about Machine Learning
 

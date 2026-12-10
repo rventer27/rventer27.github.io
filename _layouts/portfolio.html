@@ -1,0 +1,33 @@
+---
+layout: portfolio-base
+---
+<main id="main" class="home-page" tabindex="-1">
+  <!-- Keep fragment links from the original homepage working. -->
+  <section id="hello-world" class="hero" aria-labelledby="hero-title">
+    <img class="hero-image" src="{{ '/assets/images/snowy-lake.webp' | relative_url }}" alt="" width="1600" height="400" fetchpriority="high">
+    <div class="hero-copy">
+      <h1 id="hero-title">Learning Portfolio</h1>
+      <div id="goals" class="hero-intro">{{ content }}</div>
+    </div>
+  </section>
+  <section id="work" class="work" aria-labelledby="work-title">
+    <h2 id="work-title">Coursework</h2>
+    <ul class="project-index" role="list">
+      {% for project in site.data.home.project_entries %}
+        <li>
+          <a class="project-entry" href="{{ project.url | relative_url }}" aria-labelledby="project-{{ forloop.index }}{% if project.draft %} status-{{ forloop.index }}{% endif %}">
+            <div class="entry-copy">
+              <p class="entry-meta">
+                <span>{{ project.topic | escape }}</span>
+                {% if project.draft %}<span class="draft-label" id="status-{{ forloop.index }}">Draft</span>{% endif %}
+              </p>
+              <h3 id="project-{{ forloop.index }}">{% if project.week %}<span class="entry-week">Week {{ project.week }}:</span> {% endif %}{{ project.title | escape }}</h3>
+              <p class="entry-description">{{ project.desc | escape }}</p>
+            </div>
+            <span class="entry-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+</main>

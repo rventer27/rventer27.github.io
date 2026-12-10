@@ -4,11 +4,18 @@ navbar_entries:
 
 project_entries:
   - title: AI and Emerging Technologies
+    week: 1
     url: ai-emerging-technologies
-    desc: Discussion responses about AI and emerging technologies
+    topic: Emerging technology
+    desc: How silent-speech headphones turn facial movement into text, and where transcription can go wrong.
   - title: Machine Learning Basics
+    week: 2
     url: machine-learning-basics
-    desc: Brief analysis on an application of machine learning
+    topic: Machine learning
+    desc: A plain-language walkthrough of how machine learning models find patterns in data and make predictions.
   - title: An AI Analysis of Dune
+    week: 5
     url: dune
-    desc: Using AI to analyze a story about a post-AI universe
+    topic: AI and fiction
+    desc: Using AI to analyze a story set in a world that has turned away from it.
+    draft: true
