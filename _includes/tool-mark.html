@@ -1,0 +1,6 @@
+{% if include.tool.logo %}
+  {% assign logo_path = '/assets/images/tools/' | append: include.tool.logo | append: '.webp' %}
+  <img class="tool-logo" src="{{ logo_path | relative_url }}" alt="" width="36" height="36" decoding="async">
+{% else %}
+  <span class="tool-logo tool-database" aria-hidden="true"></span>
+{% endif %}

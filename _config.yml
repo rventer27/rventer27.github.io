@@ -3,6 +3,11 @@ description: Welcome to my Student Learning Portfolio, where I will be housing s
 portfolio_name: Ryan Venter
 url: https://rventer27.github.io
 
+collections:
+  use_cases:
+    output: true
+    permalink: /use-cases/:path.html
+
 remote_theme: ColumbusStateWorkforceInnovation/moonwalk-cscc
 
 theme_config:

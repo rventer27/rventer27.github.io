@@ -5,7 +5,7 @@ author: Ryan Venter
 tags: [cscc, artificial-intelligence, emerging-technologies]
 ---
 
-## Discussion Question 1: What emerging technology did you choose? How is AI being used to support this technology? 
+## Discussion Question 1: What Emerging Technology Did You Choose? How Is AI Being Used to Support This Technology?
 
 For this assignment, the emerging technology I decided to research is one that I stumbled across while scrolling Twitter recently. 
 Tacit, a company out of San Francisco, recently announced their first commercial product: a pair of headphones that can interpret lip, tongue, jaw, and vocal cord movements to derive text, without any actual sound coming from your mouth. Tacit has coined this as “silent speech”. 
@@ -17,7 +17,7 @@ If this technology becomes mainstream, I just hope they can reduce the size of t
 
 Research Citation: https://www.tacit.ai/technology
 
-## Discussion Question 2: Are there any concerns with using AI for this application? 
+## Discussion Question 2: Are There Any Concerns With Using AI for This Application?
 
 When it comes to concerns regarding the use of AI with this technology, one potential red flag comes to mind: the AI’s ability to accurately transcribe the user’s intended words into text. My understanding is that the radio waves emitted by the device are very faint, so I imagine other factors might alter them. Breathing, swallowing, muscle micro-movements around the face, tongue clicking, moisture levels, and others might all have some impact on how the radio waves change during use. I can picture a scenario where these factors create “noise” that might lead to incorrect or failed transcriptions. 
 

@@ -1,0 +1,40 @@
+---
+layout: portfolio-base
+title: Use Cases
+description: Proposed portfolio projects across analytics, automation, AI, and software delivery tools.
+---
+<main id="main" class="cases-page" tabindex="-1">
+  <header class="article-header">
+    <h1>Use Cases</h1>
+    <nav class="case-group-jump" aria-label="Jump to a Tool Group">
+      {% for group in site.data.tools %}
+        <a href="#group-{{ group.title | slugify }}">{{ group.title | escape }}</a>
+      {% endfor %}
+    </nav>
+    <p class="section-intro">Proposed portfolio projects. Each brief describes the problem to solve, how I would approach it, and the work I would share.</p>
+  </header>
+  {% for group in site.data.tools %}
+    {% assign group_id = group.title | slugify | prepend: 'group-' %}
+    <section id="{{ group_id }}" class="case-group-section" aria-labelledby="{{ group_id }}-heading">
+      <h2 id="{{ group_id }}-heading">{{ group.title | escape }}</h2>
+      {% for tool in group.entries %}
+        {% assign tool_id = tool.name | slugify %}
+        {% assign tool_cases = site.use_cases | where: 'tool', tool_id | sort: 'order' %}
+        <section id="{{ tool_id }}" class="case-tool-section" aria-labelledby="{{ tool_id }}-heading">
+          <h3 id="{{ tool_id }}-heading">{% include tool-mark.html tool=tool %} {{ tool.name | escape }}</h3>
+          <ul class="case-card-grid" role="list">
+            {% for project in tool_cases %}
+              <li>
+                <a class="case-card" href="{{ project.url | relative_url }}">
+                  <h4>{{ project.title | escape }}</h4>
+                  <p>{{ project.summary | escape }}</p>
+                  <span class="case-card-action" aria-hidden="true">View Project Brief ↗</span>
+                </a>
+              </li>
+            {% endfor %}
+          </ul>
+        </section>
+      {% endfor %}
+    </section>
+  {% endfor %}
+</main>

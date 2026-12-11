@@ -19,7 +19,9 @@
           <span>{{ site.portfolio_name | escape }}</span>
         </a>
         <nav class="site-nav" aria-label="Main navigation">
-          <a class="coursework-nav" href="{{ '/' | relative_url }}#work">Coursework <span aria-hidden="true">↘</span></a>
+          <a{% if page.url == '/' or page.layout == 'learning-entry' %} class="coursework-nav"{% endif %} href="{{ '/' | relative_url }}#work">Coursework <span aria-hidden="true">↘</span></a>
+          <a href="{{ '/' | relative_url }}#tools">Tools <span aria-hidden="true">↘</span></a>
+          {% include use-case-menu.html %}
           {% for link in site.data.home.navbar_entries %}
             <a href="{{ link.url | escape }}">{{ link.title | escape }} <span aria-hidden="true">↗</span></a>
           {% endfor %}

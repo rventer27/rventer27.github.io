@@ -1,0 +1,52 @@
+- title: Automation & Low-Code
+  entries:
+    - name: Power Automate
+      logo: power-automate
+    - name: n8n
+      logo: n8n
+    - name: Power Apps
+      logo: power-apps
+    - name: Power Platform
+      logo: power-platform
+
+- title: Reporting & Visualization
+  entries:
+    - name: Tableau
+      logo: tableau
+    - name: Power BI
+      logo: power-bi
+    - name: Excel
+      logo: excel
+
+- title: Data Platforms & Governance
+  entries:
+    - name: Snowflake
+      logo: snowflake
+    - name: Dataverse
+      logo: dataverse
+    - name: Alation
+      logo: alation
+
+- title: AI Assistants & Agents
+  entries:
+    - name: Codex
+      logo: codex
+    - name: Copilot
+      logo: copilot
+    - name: Copilot Studio
+      logo: copilot-studio
+
+- title: Development & Project Tracking
+  entries:
+    - name: GitHub
+      logo: github
+    - name: Jira
+      logo: jira
+    - name: Trello
+      logo: trello
+
+- title: Data Preparation & Querying
+  entries:
+    - name: Alteryx
+      logo: alteryx
+    - name: SQL

@@ -1,7 +1,6 @@
 ---
 layout: learning-entry
 title: An AI Analysis of Dune
-draft_note: This page currently contains placeholder text from the emerging technologies assignment.
 author: Ryan Venter
 tags: [cscc, artificial-intelligence, dune]
 ---

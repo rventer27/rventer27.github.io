@@ -1,0 +1,29 @@
+<details class="use-case-menu{% if page.url contains '/use-cases' %} is-current{% endif %}">
+  <summary>Use Cases <span class="menu-chevron" aria-hidden="true"></span></summary>
+  <div class="case-menu-panel">
+    <a class="case-menu-overview" href="{{ '/use-cases.html' | relative_url }}"{% if page.url == '/use-cases.html' %} aria-current="page"{% endif %}>All Use Cases</a>
+    {% for group in site.data.tools %}
+      {% assign active_group_tool = group.entries | where: 'name', page.platform | first %}
+      <details class="case-menu-group"{% if page.tool and active_group_tool %} open{% endif %}>
+        <summary>{{ group.title | escape }} <span class="menu-chevron" aria-hidden="true"></span></summary>
+        <ul class="case-menu-tools" role="list">
+          {% for tool in group.entries %}
+            {% assign tool_id = tool.name | slugify %}
+            {% assign tool_cases = site.use_cases | where: 'tool', tool_id | sort: 'order' %}
+            <li class="case-menu-tool">
+              <a class="case-menu-tool-link" href="{{ '/use-cases.html' | relative_url }}#{{ tool_id }}">{{ tool.name | escape }}</a>
+              <details class="case-menu-projects"{% if page.tool == tool_id %} open{% endif %}>
+                <summary aria-label="{{ tool.name | escape }} Projects"><span class="menu-chevron" aria-hidden="true"></span></summary>
+                <ul role="list">
+                  {% for project in tool_cases %}
+                    <li><a href="{{ project.url | relative_url }}"{% if page.url == project.url %} aria-current="page"{% endif %}>{{ project.title | escape }}</a></li>
+                  {% endfor %}
+                </ul>
+              </details>
+            </li>
+          {% endfor %}
+        </ul>
+      </details>
+    {% endfor %}
+  </div>
+</details>
