@@ -1,0 +1,37 @@
+---
+layout: portfolio-base
+---
+<main id="main" class="reading-page case-study" tabindex="-1">
+  <article>
+    <header class="article-header">
+      <a class="back-link" href="{{ '/use-cases.html' | relative_url }}#{{ page.tool }}"><span aria-hidden="true">←</span> {{ page.platform | escape }} Use Cases</a>
+      <h1>{{ page.title | escape }}</h1>
+      <p class="section-intro">{{ page.summary | escape }}</p>
+      <p class="case-status">Proposed Project</p>
+    </header>
+    <div class="prose">
+      <section aria-labelledby="objective">
+        <h2 id="objective">Objective</h2>
+        <p>{{ page.objective | escape }}</p>
+      </section>
+      <section aria-labelledby="expected-outcomes">
+        <h2 id="expected-outcomes">Expected Outcomes</h2>
+        <ul>
+          {% for outcome in page.expected_outcomes %}<li>{{ outcome | escape }}</li>{% endfor %}
+        </ul>
+      </section>
+      <section aria-labelledby="implementation">
+        <h2 id="implementation">Implementation Plan</h2>
+        <ol>
+          {% for step in page.approach %}<li>{{ step | escape }}</li>{% endfor %}
+        </ol>
+      </section>
+      <section aria-labelledby="work-samples">
+        <h2 id="work-samples">Planned Work Samples</h2>
+        <ul>
+          {% for sample in page.work_samples %}<li>{{ sample | escape }}</li>{% endfor %}
+        </ul>
+      </section>
+    </div>
+  </article>
+</main>
