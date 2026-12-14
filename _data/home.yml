@@ -12,12 +12,12 @@ project_entries:
     week: 2
     url: machine-learning-basics
     topic: Machine Learning
-    desc: A plain-language walkthrough of how machine learning models find patterns in data and make predictions.
+    desc: A walkthrough of how machine learning models find patterns in data and make predictions.
   - title: Teachable Machine
     week: 3 & 4
     url: TeachableMachine
-    topic: Teachable Machine
-    desc: Teachable Machine use case
+    topic: Machine Learning
+    desc: A manufacturing application of the Teachable Machine platform.
   - title: An AI Analysis of Dune
     week: 5
     url: dune
@@ -26,5 +26,5 @@ project_entries:
   - title: Survival of the Best Fit
     week: 6
     url: SurvivalOfTheBestFit.md
-    topic: Survival of the Best Fit
-    desc: Analysis of my playthrough of the _Survival of the Best Fit_ online simulation.
+    topic: Machine Learning
+    desc: Analysis of my playthrough of the online hiring simulator.
