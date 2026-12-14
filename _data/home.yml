@@ -25,6 +25,6 @@ project_entries:
     desc: Using AI to analyze a story set in a world that has turned away from it.
   - title: Survival of the Best Fit
     week: 6
-    url: SurvivalOfTheBestFit.md
+    url: SurvivalOfTheBestFit
     topic: Machine Learning
     desc: Analysis of my playthrough of the online hiring simulator.
