@@ -23,3 +23,8 @@ project_entries:
     url: dune
     topic: AI and Fiction
     desc: Using AI to analyze a story set in a world that has turned away from it.
+  - title: Survival of the Best Fit
+    week: 6
+    url: SurvivalOfTheBestFit.md
+    topic: Survival of the Best Fit
+    desc: Analysis of my playthrough of the _Survival of the Best Fit_ online simulation.
