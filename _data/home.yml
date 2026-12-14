@@ -13,6 +13,11 @@ project_entries:
     url: machine-learning-basics
     topic: Machine Learning
     desc: A plain-language walkthrough of how machine learning models find patterns in data and make predictions.
+  - title: Teachable Machine
+    week: 3 & 4
+    url: TeachableMachine
+    topic: Teachable Machine
+    desc: Teachable Machine use case
   - title: An AI Analysis of Dune
     week: 5
     url: dune
